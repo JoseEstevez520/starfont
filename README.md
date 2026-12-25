@@ -19,7 +19,7 @@
 
 ## What is Star Stroke?
 
-The letters are by the Japanese calligrapher Takumi Tohgu, who draws them by hand in two videos, [capitals](https://youtu.be/1h_yybPIuJs) and [lowercase](https://youtu.be/IOY1i3CpmA0). This project turns them into a font you can install and type with. The numbers, accents and punctuation are additions that are not in the videos.
+The letters are by the Japanese calligrapher [Takumi Tohgu](https://www.youtube.com/@takumitohgu), who draws them by hand in two videos, [capitals](https://youtu.be/1h_yybPIuJs) and [lowercase](https://youtu.be/IOY1i3CpmA0). This project turns them into a font you can install and type with. The numbers, accents and punctuation are additions that are not in the videos.
 
 ## How it works
 
@@ -33,7 +33,12 @@ The numbers follow the star too, except for the base of the 8. Accents and most 
 - **Install one file**, [`StarStroke.ttf`](StarStroke.ttf).
 
 <p align="center">
-  <img src="images/preview.png" alt="All the characters and three sentences in Spanish" width="100%">
+  <img src="images/preview.png" alt="All the characters and three sentences in English" width="100%">
+</p>
+
+<p align="center">
+  <img src="images/poster.jpg" alt="A climber on a snowy slope with wings of light that read: to become a star you must burn" width="60%"><br>
+  <sub>Art from the manga <a href="https://en.wikipedia.org/wiki/The_Climber_(manga)">The Climber</a>, by <a href="https://en.wikipedia.org/wiki/Shin-ichi_Sakamoto">Shin-ichi Sakamoto</a>.</sub>
 </p>
 
 ## License

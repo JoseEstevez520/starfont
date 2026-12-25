@@ -19,7 +19,7 @@
 
 ## Qué es Star Stroke
 
-Las letras son del calígrafo japonés Takumi Tohgu, que las dibuja a mano en dos vídeos, [mayúsculas](https://youtu.be/1h_yybPIuJs) y [minúsculas](https://youtu.be/IOY1i3CpmA0). Este proyecto las convierte en una fuente que se puede instalar y usar para escribir. Los números, las tildes y los signos son añadidos que no salen en los vídeos.
+Las letras son del calígrafo japonés [Takumi Tohgu](https://www.youtube.com/@takumitohgu), que las dibuja a mano en dos vídeos, [mayúsculas](https://youtu.be/1h_yybPIuJs) y [minúsculas](https://youtu.be/IOY1i3CpmA0). Este proyecto las convierte en una fuente que se puede instalar y usar para escribir. Los números, las tildes y los signos son añadidos que no salen en los vídeos.
 
 ## Cómo funciona
 
@@ -33,7 +33,12 @@ Los números también siguen la estrella, salvo la base del 8. Las tildes y casi
 - **Instalar un solo archivo**, [`StarStroke.ttf`](StarStroke.ttf).
 
 <p align="center">
-  <img src="images/preview.png" alt="Todos los caracteres y tres frases en español" width="100%">
+  <img src="images/preview.png" alt="Todos los caracteres y tres frases en inglés" width="100%">
+</p>
+
+<p align="center">
+  <img src="images/poster.jpg" alt="Un escalador en la nieve con unas alas de luz donde pone: to become a star you must burn" width="60%"><br>
+  <sub>Dibujo del manga <a href="https://en.wikipedia.org/wiki/The_Climber_(manga)">The Climber</a>, de <a href="https://en.wikipedia.org/wiki/Shin-ichi_Sakamoto">Shin-ichi Sakamoto</a>.</sub>
 </p>
 
 ## Licencia
