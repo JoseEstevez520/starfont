@@ -8,7 +8,7 @@ A font whose letters are segments of one five-pointed star.
 - `fonts/`: the built font.
 - `images/`, `assets/`: generated pictures and the icon.
 
-The page lives in its own repo, `star-font-web`.
+The page lives in its own repo, `starfont-web`.
 
 ## Working here
 
