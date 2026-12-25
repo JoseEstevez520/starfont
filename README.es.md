@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://starfont.joseestevez.dev">Web</a> ·
+  <a href="https://fonts.joseestevez.dev/star-stroke">Web</a> ·
   <a href="README.md">English</a>
 </p>
 
