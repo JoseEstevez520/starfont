@@ -1,4 +1,4 @@
-"""Draw the icon, an A on its star, as SVG and PNG."""
+"""Draw the icon, an A on its star, as SVG and PNG, and the favicon."""
 from PIL import Image, ImageDraw
 import build as b
 
@@ -35,3 +35,12 @@ def png(size, radius):
 
 (b.HERE / "assets/icon.svg").write_text(svg())
 png(512, 112).save(b.HERE / "assets/icon.png")
+
+# In a browser tab the A is lost, so the favicon is the star alone, larger and thicker.
+W = 76
+k = SIZE * .87 / (max(max(xs) - min(xs), max(ys) - min(ys)) + W)
+x0, y0 = (SIZE - (max(xs) + min(xs)) * k) / 2, (SIZE + (max(ys) + min(ys)) * k) / 2
+star = "L".join(f"{x0 + b.P[c][0] * k:.1f} {y0 - b.P[c][1] * k:.1f}" for c in "TMRLN")
+(b.HERE / "assets/favicon.svg").write_text(
+    f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {SIZE} {SIZE}"><rect width="{SIZE}" height="{SIZE}" rx="102" '
+    f'fill="{SKY}"/><path d="M{star}Z" fill="none" stroke="#fff6dc" stroke-width="{W * k:.1f}" stroke-linejoin="round"/></svg>\n')
