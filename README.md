@@ -41,10 +41,9 @@ The numbers follow the star too, except for the base of the 8. Accents and most 
 ```bash
 python -m venv .venv
 .venv/bin/pip install -r requirements.txt
-.venv/bin/python scripts/build.py        # the font
-.venv/bin/python scripts/build_site.py   # the page, in site/index.html
+.venv/bin/python scripts/build.py
 ```
 
 ## License
 
-There is no license yet. The letter shapes are Takumi Tohgu's, so choosing one depends on his permission. `site/assets/InternVariable.woff2` is a separate font based on Inter, under the SIL Open Font License 1.1.
+There is no license yet. The letter shapes are Takumi Tohgu's, so choosing one depends on his permission.

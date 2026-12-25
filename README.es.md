@@ -41,10 +41,9 @@ Los números también siguen la estrella, salvo la base del 8. Las tildes y casi
 ```bash
 python -m venv .venv
 .venv/bin/pip install -r requirements.txt
-.venv/bin/python scripts/build.py        # la fuente
-.venv/bin/python scripts/build_site.py   # la página, en site/index.html
+.venv/bin/python scripts/build.py
 ```
 
 ## Licencia
 
-Todavía no hay licencia. Las formas de las letras son de Takumi Tohgu, así que elegirla depende de su permiso. `site/assets/InternVariable.woff2` es otra fuente, basada en Inter, con licencia SIL Open Font License 1.1.
+Todavía no hay licencia. Las formas de las letras son de Takumi Tohgu, así que elegirla depende de su permiso.

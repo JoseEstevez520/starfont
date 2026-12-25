@@ -1,9 +1,7 @@
-"""Draw the icon, an A on its star, as SVG and PNG, and the link preview image."""
-import shutil
+"""Draw the icon, an A on its star, as SVG and PNG."""
 from PIL import Image, ImageDraw
 import build as b
 
-SITE = b.HERE / "site"
 SKY, INK, GUIDE = "#1f2a6b", "#f4ead2", "#5a65a8"
 SIZE = 512
 xs, ys = zip(*b.P.values())
@@ -36,10 +34,4 @@ def png(size, radius):
 
 
 (b.HERE / "assets/icon.svg").write_text(svg())
-shutil.copy(b.HERE / "assets/icon.svg", SITE / "icon.svg")
 png(512, 112).save(b.HERE / "assets/icon.png")
-png(180, 0).save(SITE / "assets/icon-180.png")
-sheet = Image.open(b.IMAGES / "sheet-wide.png")
-crop = round(sheet.width * 630 / 1200)
-top = (sheet.height - crop) // 2
-sheet.crop((0, top, sheet.width, top + crop)).resize((1200, 630), Image.LANCZOS).save(SITE / "assets/og.jpg", quality=88)
