@@ -33,7 +33,7 @@ Los números también siguen la estrella, salvo la base del 8. Las tildes y casi
 - **Instalar un solo archivo**, [`StarStroke.ttf`](StarStroke.ttf).
 
 <p align="center">
-  <img src="images/preview.png" alt="Todos los caracteres y tres frases en inglés" width="100%">
+  <img src="images/characters.png" alt="Todos los caracteres y tres frases en inglés" width="100%">
 </p>
 
 <p align="center">
