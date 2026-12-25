@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/icon.png" alt="Star Stroke" width="104">
+  <img src="images/icon.png" alt="Star Stroke" width="104">
 </p>
 
 <h1 align="center">Star Stroke</h1>
@@ -9,6 +9,7 @@
 </p>
 
 <p align="center">
+  <a href="https://starfont.joseestevez.dev">Website</a> ·
   <a href="README.es.md">Español</a>
 </p>
 
@@ -29,20 +30,11 @@ The numbers follow the star too, except for the base of the 8. Accents and most 
 ## What you can do today
 
 - **Write in English and Spanish** with 93 characters: capitals, lowercase, numbers, accents and basic punctuation. There are no brackets or currency signs yet.
-- **Install one file**, [`fonts/StarStroke.ttf`](fonts/StarStroke.ttf).
-- **Change a letter** in [`scripts/build.py`](scripts/build.py), where each one is a short list of points on the star.
+- **Install one file**, [`StarStroke.ttf`](StarStroke.ttf).
 
 <p align="center">
   <img src="images/preview.png" alt="All the characters and three sentences in Spanish" width="100%">
 </p>
-
-## Run it locally
-
-```bash
-python -m venv .venv
-.venv/bin/pip install -r requirements.txt
-.venv/bin/python scripts/build.py
-```
 
 ## License
 

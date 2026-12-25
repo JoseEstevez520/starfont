@@ -1,5 +1,0 @@
-fonttools
-numpy
-pillow
-scipy
-shapely

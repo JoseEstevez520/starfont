@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/icon.png" alt="Star Stroke" width="104">
+  <img src="images/icon.png" alt="Star Stroke" width="104">
 </p>
 
 <h1 align="center">Star Stroke</h1>
@@ -9,6 +9,7 @@
 </p>
 
 <p align="center">
+  <a href="https://starfont.joseestevez.dev">Web</a> ·
   <a href="README.md">English</a>
 </p>
 
@@ -29,20 +30,11 @@ Los números también siguen la estrella, salvo la base del 8. Las tildes y casi
 ## Qué puedes hacer hoy
 
 - **Escribir en inglés y español** con 93 caracteres: mayúsculas, minúsculas, números, tildes y signos básicos. Aún no hay paréntesis ni símbolos de moneda.
-- **Instalar un solo archivo**, [`fonts/StarStroke.ttf`](fonts/StarStroke.ttf).
-- **Cambiar una letra** en [`scripts/build.py`](scripts/build.py), donde cada una es una lista corta de puntos de la estrella.
+- **Instalar un solo archivo**, [`StarStroke.ttf`](StarStroke.ttf).
 
 <p align="center">
   <img src="images/preview.png" alt="Todos los caracteres y tres frases en español" width="100%">
 </p>
-
-## Ejecutarlo en local
-
-```bash
-python -m venv .venv
-.venv/bin/pip install -r requirements.txt
-.venv/bin/python scripts/build.py
-```
 
 ## Licencia
 
