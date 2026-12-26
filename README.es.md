@@ -25,15 +25,15 @@ Las letras son del calígrafo japonés [Takumi Tohgu](https://www.youtube.com/@t
 
 Una estrella son cinco líneas rectas. Cada letra sigue algunas y se salta el resto. En la fuente las letras están estiradas a la misma altura para que funcionen en una línea de texto, y los palos de la p y la q son más largos que en el vídeo.
 
-Los números también siguen la estrella, salvo la base del 8. También las rayas y las barras, y el asterisco es la propia estrella. Las tildes y los demás signos son trazos sueltos. Las letras griegas y cirílicas usan la estrella cuando caben en ella, y trazos propios cuando no.
+Los números también siguen la estrella, salvo la base del 8. También las rayas y las barras, y el asterisco es la propia estrella. Las tildes y los demás signos son trazos sueltos.
 
 ## Qué puedes hacer hoy
 
-- **Escribir en muchos idiomas** con 913 caracteres: los europeos de alfabeto latino, y también griego, cirílico, vietnamita y pinyin. Hay además paréntesis, rayas, monedas, signos de cálculo, estrellas, corazones y flechas.
+- **Escribir en casi todos los idiomas europeos de alfabeto latino** con 342 caracteres: mayúsculas, minúsculas, números, tildes, signos, paréntesis, rayas, monedas, signos de cálculo, estrellas, corazones y flechas.
 - **Instalar un solo archivo**, [`StarStroke.ttf`](StarStroke.ttf).
 
 <p align="center">
-  <img src="images/characters-4.png" alt="Letras, números, algunas tildes y signos, y cuatro frases" width="100%">
+  <img src="images/characters-3.png" alt="Letras, números, algunas tildes y signos, y tres frases en inglés" width="100%">
 </p>
 
 <p align="center">
