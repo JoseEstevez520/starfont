@@ -37,7 +37,7 @@ Los números también siguen la estrella, salvo la base del 8. Las tildes y casi
 </p>
 
 <p align="center">
-  <img src="images/poster.jpg" alt="Un escalador en la nieve con unas alas de luz donde pone: to become a star you must burn" width="60%"><br>
+  <img src="images/poster-wide.jpg" alt="Un escalador en la nieve con unas alas de luz donde pone: to become a star you must burn" width="100%"><br>
   <sub>Dibujo del manga <a href="https://en.wikipedia.org/wiki/The_Climber_(manga)">The Climber</a>, de <a href="https://en.wikipedia.org/wiki/Shin-ichi_Sakamoto">Shin-ichi Sakamoto</a>.</sub>
 </p>
 

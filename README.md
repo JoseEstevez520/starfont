@@ -37,7 +37,7 @@ The numbers follow the star too, except for the base of the 8. Accents and most 
 </p>
 
 <p align="center">
-  <img src="images/poster.jpg" alt="A climber on a snowy slope with wings of light that read: to become a star you must burn" width="60%"><br>
+  <img src="images/poster-wide.jpg" alt="A climber on a snowy slope with wings of light that read: to become a star you must burn" width="100%"><br>
   <sub>Art from the manga <a href="https://en.wikipedia.org/wiki/The_Climber_(manga)">The Climber</a>, by <a href="https://en.wikipedia.org/wiki/Shin-ichi_Sakamoto">Shin-ichi Sakamoto</a>.</sub>
 </p>
 
