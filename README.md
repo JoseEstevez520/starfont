@@ -29,7 +29,7 @@ The numbers follow the star too, except for the base of the 8. So do the dashes 
 
 ## What you can do today
 
-- **Write in most European languages that use Latin letters** with 342 characters: capitals, lowercase, numbers, accents, punctuation, brackets, dashes, currency and math signs, stars, hearts and arrows.
+- **Write in most European languages that use Latin letters** with 390 characters: capitals, lowercase, numbers, accents, punctuation, brackets, dashes, currency and math signs, stars, hearts and arrows.
 - **Install one file**, [`StarStroke.ttf`](StarStroke.ttf).
 
 <p align="center">
