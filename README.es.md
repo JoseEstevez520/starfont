@@ -29,7 +29,7 @@ Los números también siguen la estrella, salvo la base del 8. También las raya
 
 ## Qué puedes hacer hoy
 
-- **Escribir en casi todos los idiomas europeos de alfabeto latino** con 333 caracteres: mayúsculas, minúsculas, números, tildes, signos, paréntesis, rayas, monedas y signos de cálculo.
+- **Escribir en casi todos los idiomas europeos de alfabeto latino** con 342 caracteres: mayúsculas, minúsculas, números, tildes, signos, paréntesis, rayas, monedas, signos de cálculo, estrellas, corazones y flechas.
 - **Instalar un solo archivo**, [`StarStroke.ttf`](StarStroke.ttf).
 
 <p align="center">
