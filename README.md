@@ -29,11 +29,11 @@ The numbers follow the star too, except for the base of the 8. Accents and most 
 
 ## What you can do today
 
-- **Write in English and Spanish** with 93 characters: capitals, lowercase, numbers, accents and basic punctuation. There are no brackets or currency signs yet.
+- **Write in most European languages that use Latin letters** with 333 characters: capitals, lowercase, numbers, accents, punctuation, brackets, dashes, currency and math signs.
 - **Install one file**, [`StarStroke.ttf`](StarStroke.ttf).
 
 <p align="center">
-  <img src="images/characters.png" alt="All the characters and three sentences in English" width="100%">
+  <img src="images/characters-2.png" alt="Letters, numbers, some of the accents and signs, and three sentences" width="100%">
 </p>
 
 <p align="center">

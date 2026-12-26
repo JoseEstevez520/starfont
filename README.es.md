@@ -29,11 +29,11 @@ Los números también siguen la estrella, salvo la base del 8. Las tildes y casi
 
 ## Qué puedes hacer hoy
 
-- **Escribir en inglés y español** con 93 caracteres: mayúsculas, minúsculas, números, tildes y signos básicos. Aún no hay paréntesis ni símbolos de moneda.
+- **Escribir en casi todos los idiomas europeos de alfabeto latino** con 333 caracteres: mayúsculas, minúsculas, números, tildes, signos, paréntesis, rayas, monedas y signos de cálculo.
 - **Instalar un solo archivo**, [`StarStroke.ttf`](StarStroke.ttf).
 
 <p align="center">
-  <img src="images/characters.png" alt="Todos los caracteres y tres frases en inglés" width="100%">
+  <img src="images/characters-2.png" alt="Letras, números, algunas tildes y signos, y tres frases en inglés" width="100%">
 </p>
 
 <p align="center">
