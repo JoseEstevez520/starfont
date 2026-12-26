@@ -25,7 +25,7 @@ Las letras son del calígrafo japonés [Takumi Tohgu](https://www.youtube.com/@t
 
 Una estrella son cinco líneas rectas. Cada letra sigue algunas y se salta el resto. En la fuente las letras están estiradas a la misma altura para que funcionen en una línea de texto, y los palos de la p y la q son más largos que en el vídeo.
 
-Los números también siguen la estrella, salvo la base del 8. Las tildes y casi todos los signos son trazos sueltos.
+Los números también siguen la estrella, salvo la base del 8. También las rayas y las barras, y el asterisco es la propia estrella. Las tildes y los demás signos son trazos sueltos.
 
 ## Qué puedes hacer hoy
 
@@ -33,7 +33,7 @@ Los números también siguen la estrella, salvo la base del 8. Las tildes y casi
 - **Instalar un solo archivo**, [`StarStroke.ttf`](StarStroke.ttf).
 
 <p align="center">
-  <img src="images/characters-2.png" alt="Letras, números, algunas tildes y signos, y tres frases en inglés" width="100%">
+  <img src="images/characters-3.png" alt="Letras, números, algunas tildes y signos, y tres frases en inglés" width="100%">
 </p>
 
 <p align="center">

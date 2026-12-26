@@ -25,7 +25,7 @@ The letters are by the Japanese calligrapher [Takumi Tohgu](https://www.youtube.
 
 A star is five straight lines. Each letter follows some of them and skips the rest. In the font the letters are stretched to the same height so they work in a line of text, and the tails of p and q are longer than in the video.
 
-The numbers follow the star too, except for the base of the 8. Accents and most punctuation are plain strokes.
+The numbers follow the star too, except for the base of the 8. So do the dashes and slashes, and the asterisk is the star itself. Accents and the rest of the punctuation are plain strokes.
 
 ## What you can do today
 
@@ -33,7 +33,7 @@ The numbers follow the star too, except for the base of the 8. Accents and most 
 - **Install one file**, [`StarStroke.ttf`](StarStroke.ttf).
 
 <p align="center">
-  <img src="images/characters-2.png" alt="Letters, numbers, some of the accents and signs, and three sentences" width="100%">
+  <img src="images/characters-3.png" alt="Letters, numbers, some of the accents and signs, and three sentences" width="100%">
 </p>
 
 <p align="center">
