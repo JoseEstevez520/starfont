@@ -25,15 +25,15 @@ The letters are by the Japanese calligrapher [Takumi Tohgu](https://www.youtube.
 
 A star is five straight lines. Each letter follows some of them and skips the rest. In the font the letters are stretched to the same height so they work in a line of text, and the tails of p and q are longer than in the video.
 
-The numbers follow the star too, except for the base of the 8. So do the dashes and slashes, and the asterisk is the star itself. Accents and the rest of the punctuation are plain strokes.
+The numbers follow the star too, except for the base of the 8. So do the dashes and slashes, and the asterisk is the star itself. Accents and the rest of the punctuation are plain strokes. Greek and Cyrillic letters use the star when they fit in it, and strokes of their own when they do not.
 
 ## What you can do today
 
-- **Write in most European languages that use Latin letters** with 342 characters: capitals, lowercase, numbers, accents, punctuation, brackets, dashes, currency and math signs, stars, hearts and arrows.
+- **Write in many languages** with 913 characters: the ones in Europe that use Latin letters, plus Greek, Cyrillic, Vietnamese and Pinyin. There are also brackets, dashes, currency and math signs, stars, hearts and arrows.
 - **Install one file**, [`StarStroke.ttf`](StarStroke.ttf).
 
 <p align="center">
-  <img src="images/characters-3.png" alt="Letters, numbers, some of the accents and signs, and three sentences" width="100%">
+  <img src="images/characters-4.png" alt="Letters, numbers, some of the accents and signs, and four sentences" width="100%">
 </p>
 
 <p align="center">
